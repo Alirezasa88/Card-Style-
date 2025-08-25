@@ -1,0 +1,119 @@
+@font-face {
+  font-family: "yekanBakh";
+  src: url(Font/fonnts.com-YekanBakh-Bold.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "yekanBakh";
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  background: #fafffb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.card {
+  min-height: 20px;
+  width: 230px;
+  height: auto;
+  background: #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px;
+  border-radius: 22px;
+}
+
+.image {
+  position: relative;
+  margin-block: 0 4px;
+}
+
+.image > img {
+  width: 100%;
+  border-radius: 16px;
+  background: #aaa;
+}
+
+.image > h4 {
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  padding: 0 8px;
+  background: #34fe34;
+  border-radius: 8px;
+  color: #fff;
+  box-shadow: 0 0 5px #84fe98, 0 0 10px #84fe98;
+  cursor: pointer;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 1.2em;
+  color: #444;
+}
+
+.bio {
+  font-size: 0.9em;
+  color: #666;
+  font-weight: 0;
+  text-align: center;
+  line-height: 14px;
+  margin-block: 0 11px;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: #ccc;
+  padding: 3px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.buy {
+  border: none;
+  outline: none;
+  font-family: "yekanBakh";
+  background: #ddd;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 0.9em;
+  z-index: 999;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+  color: #666;
+}
+
+.price {
+  font-weight: 0;
+  font-weight: 0.7em;
+  color: #666;
+  transition: 0.2s ease-in-out;
+}
+
+.bottom:hover > .buy {
+  background: #eee;
+  color: #000;
+}
+
+.bottom:hover > .price {
+  color: #222;
+}
+
+.buy:active{ 
+  transform: scale(0.96);
+}
